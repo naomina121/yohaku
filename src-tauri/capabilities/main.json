@@ -1,0 +1,9 @@
+{
+  "identifier": "main-journal",
+  "description": "Local main window only. No general filesystem, shell, HTTP or dialog access.",
+  "windows": ["main"],
+  "permissions": [
+    "allow-load-journal", "allow-save-journal", "allow-export-file",
+    "core:event:allow-listen", "core:event:allow-unlisten", "core:window:allow-destroy"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "productName": "Yohaku",
+  "version": "0.1.2",
+  "identifier": "com.naomina121.yohaku",
+  "build": {
+    "frontendDist": "../web"
+  },
+  "app": {
+    "windows": [],
+    "withGlobalTauri": true,
+    "security": {
+      "capabilities": [
+        "main-journal"
+      ],
+      "csp": "default-src 'none'; connect-src ipc:; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "deb",
+      "appimage"
+    ],
+    "category": "Productivity",
+    "license": "MIT",
+    "shortDescription": "余白帖 — 端末内に保存するタイムライン型メモ帳",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.png"
+    ],
+    "linux": {
+      "deb": {
+        "section": "utils",
+        "files": {
+          "/usr/share/doc/yohaku/LICENSE": "../LICENSE",
+          "/usr/share/doc/yohaku/THIRD-PARTY.txt": "../THIRD-PARTY.txt"
+        }
+      },
+      "appimage": {
+        "files": {
+          "/usr/share/doc/yohaku/LICENSE": "../LICENSE",
+          "/usr/share/doc/yohaku/THIRD-PARTY.txt": "../THIRD-PARTY.txt"
+        }
+      }
+    }
+  }
+}

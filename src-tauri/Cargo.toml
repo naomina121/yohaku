@@ -1,0 +1,23 @@
+[package]
+name = "yohaku"
+version = "0.1.2"
+description = "余白帖 — オフラインで使えるタイムライン型メモ帳"
+authors = ["naomina121"]
+edition = "2021"
+license = "MIT"
+publish = false
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2.9", features = [] }
+tauri-plugin-dialog = "2"
+serde_json = "1"
+tempfile = "3"
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]
+
+[profile.release]
+strip = true

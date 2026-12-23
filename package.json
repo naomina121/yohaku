@@ -1,0 +1,13 @@
+{
+  "name": "yohaku-desktop",
+  "version": "0.1.2",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "tauri dev --no-dev-server",
+    "build": "tauri build --bundles deb,appimage -- --locked",
+    "test": "node --check web/app.js && cargo test --manifest-path src-tauri/Cargo.toml --locked",
+    "tauri": "tauri"
+  },
+  "devDependencies": { "@tauri-apps/cli": "2.13.1" }
+}
